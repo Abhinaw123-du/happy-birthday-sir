@@ -1,0 +1,25 @@
+*
+{
+	margin: 0px;
+	padding: 0px;
+} 
+body{
+	background-image:url('bg.jpg');
+	text-align:center;
+}
+div u{
+	background-color:yellow;
+	color:red;
+	border:5px solid black
+}
+div p{
+	background-color:yellow;
+	color:black;
+	border-left:5px solid black;
+	border-right:5px solid black;
+}
+pre{
+	background-color:black;
+	color:white;
+	text-size:20px;
+}

@@ -1,0 +1,13 @@
+*
+{
+	margin: 0px;
+	padding: 0px;
+}
+body{
+	background-image:url("background2.jpeg");
+	font-size:20px;
+	text-align:center;
+}
+div{
+	background-color: blue;
+}

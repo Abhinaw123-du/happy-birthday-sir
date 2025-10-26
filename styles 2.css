@@ -1,0 +1,23 @@
+*
+{
+	margin: 0px;
+	padding: 0px;
+}
+body{
+	background-image:url("background.jpeg");
+	text-align:center;
+}
+div  i{
+	background-color:blue;
+	color:black;
+	font-size:20px;
+}
+#div2{
+	background-color:red;
+	font-size:20px;
+}
+button{
+	background-color:black;
+	color:white;
+	font-size:20px;
+}
